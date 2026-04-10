@@ -1,0 +1,14 @@
+{
+  "name": "api-nodejs_mongodb",
+  "version": "1.0.0",
+  "description": "hieudev mern stack",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "hieudev",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
